@@ -32,5 +32,14 @@ internal class Program
         }
         #endregion
 
+        #region Q4
+        var productsUnitPricebetween = products.Where(p => p.UnitPrice >= 10 && p.UnitPrice <= 30);
+        Console.WriteLine("\n=================== Products Where UnitPrice is between 10 and 30 =============================");
+        foreach (var product in productsUnitPricebetween)
+        {
+            Console.WriteLine($"\n Name: {product.ProductName} - Price : {product.UnitPrice}");
+        }
+        #endregion
+
     }
 }
