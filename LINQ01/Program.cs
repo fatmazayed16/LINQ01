@@ -60,5 +60,15 @@ internal class Program
         }
         #endregion
 
+        #region Q07
+        var productsWithIndex = products.Select((p, index) => new { Index = index +1 , Name = p.ProductName });
+        Console.WriteLine("\n======================================================");
+
+        foreach (var product in productsWithIndex)
+        {
+            Console.WriteLine($"{product.Index}. {product.Name}");
+        }
+        #endregion
+
     }
 }
