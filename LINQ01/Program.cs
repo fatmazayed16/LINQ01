@@ -23,6 +23,14 @@ internal class Program
         }
         #endregion
 
-        
+        #region Q3
+        var sortedProducts = products.OrderBy(p => p.UnitPrice);
+        Console.WriteLine("\n================================================");
+        foreach (var product in sortedProducts)
+        {
+            Console.WriteLine($"\n Name: {product.ProductName} - Price : {product.UnitPrice}");
+        }
+        #endregion
+
     }
 }
