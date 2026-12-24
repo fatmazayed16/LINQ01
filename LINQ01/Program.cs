@@ -48,9 +48,17 @@ internal class Program
         {
             Console.WriteLine($"\n Name: {product.ProductName} - Stock : {product.UnitsInStock}");
         }
-
         #endregion
 
+        #region Q06
+        var Products06 = products.Select(p => new 
+                                        { p.ProductName, p.UnitPrice , StockStatus = p.UnitsInStock > 0 ? "In Stock" : "Out of Stock" });
+        Console.WriteLine("\n======================================================");
+        foreach (var product in Products06)
+        {
+            Console.WriteLine($"\n Name: {product.ProductName} - Price : {product.UnitPrice} - Status : {product.StockStatus}");
+        }
+        #endregion
 
     }
 }
