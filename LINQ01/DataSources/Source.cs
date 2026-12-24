@@ -1,6 +1,6 @@
-﻿using LINQ.Models;
+﻿using LINQ01.Models;
 
-namespace LINQ.DataSources
+namespace LINQ01.DataSources
 {
 	public static class Source
 	{

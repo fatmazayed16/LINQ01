@@ -1,4 +1,4 @@
-﻿namespace LINQ.Models
+﻿namespace LINQ01.Models
 {
 	public class Product
 	{
