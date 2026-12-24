@@ -41,5 +41,16 @@ internal class Program
         }
         #endregion
 
+        #region Q5
+        var productBelongToCondiments = products.Where(p => p.UnitsInStock > 0 && p.Category == "Condiments");
+        Console.WriteLine("\n=================== Products That Belong to Condiments Category and Have Units in Stock =============================");
+        foreach(var product in productBelongToCondiments)
+        {
+            Console.WriteLine($"\n Name: {product.ProductName} - Stock : {product.UnitsInStock}");
+        }
+
+        #endregion
+
+
     }
 }
