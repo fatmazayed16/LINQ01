@@ -14,5 +14,15 @@ internal class Program
         }
         #endregion
 
+        #region Q2
+        var productNames = products.Select(p => p.ProductName);
+        Console.WriteLine("\n================================================");
+        foreach (var name in productNames)
+        {
+            Console.WriteLine($"\n Name: {name}");
+        }
+        #endregion
+
+        
     }
 }
